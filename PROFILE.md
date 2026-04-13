@@ -16,7 +16,7 @@
 
 
 ## My Journey in Tech so far
-I started my journey in tech by learning programming languages C++ that helped me on understanding the basics and strengthen my fundamentals.
+I started my journey in tech by learning programming languages C++ that helped me on understanding the basics and to strengthen my fundamentals.
 
 In the web development , I learned HTML, CSS, Tailwind CSS, Javascript and React to create simple and interactive user interfaces. I am still working on and improving my JavaScript and React skills and trying to get more comfortable with building real projects.
 
