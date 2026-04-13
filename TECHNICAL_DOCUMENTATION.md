@@ -1,6 +1,5 @@
 # Tech Deep Dive: [Insert Your Chosen Technology Here]
-**Written by:** Riya Bhele/LCS2025043
-
+**Written by:** Riya Bhele / LCS2025043
 ---
 
 ## The Hook: Why I Chose This Stack
