@@ -1,10 +1,10 @@
-# Tech Deep Dive: [Insert Your Chosen Technology Here]
-**Written by:** [Your Name / Roll Number]
+# Tech Deep Dive: 
+**Written by:** D. Rohit Phani Datta / LCS2025003
 
 ---
 
 ## The Hook: Why I Chose This Stack
-[Write your response here...]
+
 
 ## Under the Hood: How it Works
 [Write your response here...]
